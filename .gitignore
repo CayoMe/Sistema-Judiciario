@@ -1,0 +1,7 @@
+# Base de Dados
+Pasta principal/Base de Dados/
+
+# Arquivos a não serem subidos
+*.exe
+*.pdf
+*.csv
