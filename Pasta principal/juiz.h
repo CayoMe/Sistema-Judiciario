@@ -64,7 +64,7 @@ typedef struct {
 //Coloquei todas as declarações aqui
 void lerTabela (char * Arquivo, Lista * li);
 Lista* callList(int capacidade_inicial);
-void concatenarArquivos(const char *dado_Entrada, FILE *dado_Saida, int prim_cabeçalho);
+void concatenarArquivos(const char *dado_Entrada, FILE *dado_Saida, int prim_cabecalho);
 void filtrarMunicipio(Lista *li, char *municipio);
 
 #endif

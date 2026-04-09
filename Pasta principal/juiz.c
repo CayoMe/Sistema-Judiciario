@@ -5,7 +5,7 @@
 #include "juiz.h"
 
 // Criei uma função para concatenar questão 1
-void concatenarArquivos(const char *dado_Entrada, FILE *dado_Saida, int prim_cabeçalho) {
+void concatenarArquivos(const char *dado_Entrada, FILE *dado_Saida, int prim_cabecalho) {
     
     FILE *original = fopen(dado_Entrada, "r");
     
@@ -18,7 +18,7 @@ void concatenarArquivos(const char *dado_Entrada, FILE *dado_Saida, int prim_cab
     char linha[2048];
     
     // Se não for o primeiro cabeçalho eu pulo ele
-    if (!prim_cabeçalho) {
+    if (!prim_cabecalho) {
         fgets(linha, sizeof(linha), original);
     }
 
